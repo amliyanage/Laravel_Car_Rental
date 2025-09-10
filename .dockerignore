@@ -1,0 +1,38 @@
+# General VCS / IDE
+.git
+.gitignore
+.github
+.idea
+.vscode
+
+# Node / Frontend
+node_modules
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+
+# PHP / Composer
+vendor
+# Keep composer.lock for reproducible builds
+
+# Laravel runtime
+storage/logs
+storage/framework/cache
+storage/framework/sessions
+storage/framework/views
+bootstrap/cache
+
+# Environment / local config
+.env
+.env.*
+!.env.example
+
+# Docker artifacts
+.dockerignore
+Dockerfile*
+
+# Misc
+*.swp
+*.tmp
+*.log
+coverage
